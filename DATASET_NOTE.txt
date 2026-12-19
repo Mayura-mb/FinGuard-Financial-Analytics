@@ -1,0 +1,7 @@
+Datasets are intentionally not included in this project folder.
+The dashboard's Complaint Category Distribution chart looks for
+bank_account_or_service_complaints.csv beside app.py. If the file is
+not present, the dashboard displays a dataset-not-found warning;
+the prediction modules do not require the raw CSV at runtime.
+The training notebooks may require the original datasets to be placed
+at the file paths specified in those notebooks.
